@@ -10,11 +10,11 @@
 | Location | JUD. BACĂU, MUN. BACĂU, STR. CONDORILOR, NR.9 |
 | Website | [https://www.aerostar.com](https://www.aerostar.com) |
 | Careers | [https://cariere.aerostar.ro/jobs](https://cariere.aerostar.ro/jobs) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (26)
+## Current Job Listings (29)
 
-_Generated: 2026-12-03T06:29:19.150Z_
+_Generated: 2026-12-04T14:27:48.716Z_
 
 ### MECANIC AVIAȚIE
 
@@ -154,15 +154,21 @@ _Generated: 2026-12-03T06:29:19.150Z_
 - **Location:** BACAU
 - **Status:** scraped
 
+### STRUNGAR UNIVERSAL
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166681](https://mediere.anofm.ro/app/module/mediere/job/3166681)
+- **Location:** BACAU
+- **Status:** scraped
+
 ### VOPSITOR INDUSTRIAL
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166674](https://mediere.anofm.ro/app/module/mediere/job/3166674)
 - **Location:** BACAU
 - **Status:** scraped
 
-### INGINER PRELUCRARI METALURGICE
+### OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA
 
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166510](https://mediere.anofm.ro/app/module/mediere/job/3166510)
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166661](https://mediere.anofm.ro/app/module/mediere/job/3166661)
 - **Location:** BACAU
 - **Status:** scraped
 
@@ -172,9 +178,21 @@ _Generated: 2026-12-03T06:29:19.150Z_
 - **Location:** BACAU
 - **Status:** scraped
 
+### INGINER MECANIC
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166487](https://mediere.anofm.ro/app/module/mediere/job/3166487)
+- **Location:** BACAU
+- **Status:** scraped
+
 ### INGINER AVIATIE
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166481](https://mediere.anofm.ro/app/module/mediere/job/3166481)
+- **Location:** BACAU
+- **Status:** scraped
+
+### MECANIC AVIATIE
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166478](https://mediere.anofm.ro/app/module/mediere/job/3166478)
 - **Location:** BACAU
 - **Status:** scraped
 
