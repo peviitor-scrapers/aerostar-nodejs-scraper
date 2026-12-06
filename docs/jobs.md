@@ -10,11 +10,11 @@
 | Location | JUD. BACĂU, MUN. BACĂU, STR. CONDORILOR, NR.9 |
 | Website | [https://www.aerostar.com](https://www.aerostar.com) |
 | Careers | [https://cariere.aerostar.ro/jobs](https://cariere.aerostar.ro/jobs) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
-## Current Job Listings (29)
+## Current Job Listings (30)
 
-_Generated: 2026-12-05T15:18:10.636Z_
+_Generated: 2026-12-06T15:21:59.152Z_
 
 ### MECANIC AVIAȚIE
 
@@ -157,6 +157,12 @@ _Generated: 2026-12-05T15:18:10.636Z_
 ### STRUNGAR UNIVERSAL
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166681](https://mediere.anofm.ro/app/module/mediere/job/3166681)
+- **Location:** BACAU
+- **Status:** scraped
+
+### VOPSITOR INDUSTRIAL
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166674](https://mediere.anofm.ro/app/module/mediere/job/3166674)
 - **Location:** BACAU
 - **Status:** scraped
 
