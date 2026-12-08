@@ -10,11 +10,11 @@
 | Location | JUD. BACĂU, MUN. BACĂU, STR. CONDORILOR, NR.9 |
 | Website | [https://www.aerostar.com](https://www.aerostar.com) |
 | Careers | [https://cariere.aerostar.ro/jobs](https://cariere.aerostar.ro/jobs) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (28)
+## Current Job Listings (31)
 
-_Generated: 2026-12-07T18:41:52.368Z_
+_Generated: 2026-12-08T17:48:25.961Z_
 
 ### MECANIC AVIAȚIE
 
@@ -142,6 +142,13 @@ _Generated: 2026-12-07T18:41:52.368Z_
 - **Location:** Bacau
 - **Status:** scraped
 
+### SPECIALIST FORMARE PROFESIONALĂ
+
+- **URL:** [https://cariere.aerostar.ro/jobs/fef3fe1d-bd55-42b9-bf6c-d23943d2e139](https://cariere.aerostar.ro/jobs/fef3fe1d-bd55-42b9-bf6c-d23943d2e139)
+- **Work Mode:** on-site
+- **Location:** Bacau
+- **Status:** scraped
+
 ### GALVANIZATOR
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166694](https://mediere.anofm.ro/app/module/mediere/job/3166694)
@@ -166,9 +173,21 @@ _Generated: 2026-12-07T18:41:52.368Z_
 - **Location:** BACAU
 - **Status:** scraped
 
+### OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166661](https://mediere.anofm.ro/app/module/mediere/job/3166661)
+- **Location:** BACAU
+- **Status:** scraped
+
 ### INGINER PRELUCRARI METALURGICE
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166510](https://mediere.anofm.ro/app/module/mediere/job/3166510)
+- **Location:** BACAU
+- **Status:** scraped
+
+### inginer sudor
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166495](https://mediere.anofm.ro/app/module/mediere/job/3166495)
 - **Location:** BACAU
 - **Status:** scraped
 
