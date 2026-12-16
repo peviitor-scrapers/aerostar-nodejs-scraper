@@ -12,9 +12,9 @@
 | Careers | [https://cariere.aerostar.ro/jobs](https://cariere.aerostar.ro/jobs) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (32)
+## Current Job Listings (31)
 
-_Generated: 2026-12-16T01:59:37.839Z_
+_Generated: 2026-12-16T16:48:15.842Z_
 
 ### MECANIC AVIAȚIE
 
@@ -171,12 +171,6 @@ _Generated: 2026-12-16T01:59:37.839Z_
 ### STRUNGAR UNIVERSAL
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166681](https://mediere.anofm.ro/app/module/mediere/job/3166681)
-- **Location:** BACAU
-- **Status:** scraped
-
-### VOPSITOR INDUSTRIAL
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166674](https://mediere.anofm.ro/app/module/mediere/job/3166674)
 - **Location:** BACAU
 - **Status:** scraped
 
