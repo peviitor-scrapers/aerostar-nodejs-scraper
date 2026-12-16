@@ -10,11 +10,11 @@
 | Location | JUD. BACĂU, MUN. BACĂU, STR. CONDORILOR, NR.9 |
 | Website | [https://www.aerostar.com](https://www.aerostar.com) |
 | Careers | [https://cariere.aerostar.ro/jobs](https://cariere.aerostar.ro/jobs) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
-## Current Job Listings (31)
+## Current Job Listings (32)
 
-_Generated: 2026-12-15T00:49:53.262Z_
+_Generated: 2026-12-16T01:59:37.839Z_
 
 ### MECANIC AVIAȚIE
 
@@ -145,6 +145,13 @@ _Generated: 2026-12-15T00:49:53.262Z_
 ### SPECIALIST FORMARE PROFESIONALĂ
 
 - **URL:** [https://cariere.aerostar.ro/jobs/fef3fe1d-bd55-42b9-bf6c-d23943d2e139](https://cariere.aerostar.ro/jobs/fef3fe1d-bd55-42b9-bf6c-d23943d2e139)
+- **Work Mode:** on-site
+- **Location:** Bacau
+- **Status:** scraped
+
+### AGENT DE SECURITATE
+
+- **URL:** [https://cariere.aerostar.ro/jobs/371fadbf-fb2b-41f5-8f68-7c5695c7723f](https://cariere.aerostar.ro/jobs/371fadbf-fb2b-41f5-8f68-7c5695c7723f)
 - **Work Mode:** on-site
 - **Location:** Bacau
 - **Status:** scraped
