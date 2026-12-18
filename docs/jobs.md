@@ -10,11 +10,11 @@
 | Location | JUD. BACĂU, MUN. BACĂU, STR. CONDORILOR, NR.9 |
 | Website | [https://www.aerostar.com](https://www.aerostar.com) |
 | Careers | [https://cariere.aerostar.ro/jobs](https://cariere.aerostar.ro/jobs) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
 ## Current Job Listings (31)
 
-_Generated: 2026-12-17T12:32:47.829Z_
+_Generated: 2026-12-18T12:08:11.966Z_
 
 ### MECANIC AVIAȚIE
 
@@ -192,6 +192,12 @@ _Generated: 2026-12-17T12:32:47.829Z_
 - **Location:** BACAU
 - **Status:** scraped
 
+### inginer sudor
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166495](https://mediere.anofm.ro/app/module/mediere/job/3166495)
+- **Location:** BACAU
+- **Status:** scraped
+
 ### INGINER MECANIC
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166487](https://mediere.anofm.ro/app/module/mediere/job/3166487)
@@ -201,12 +207,6 @@ _Generated: 2026-12-17T12:32:47.829Z_
 ### INGINER AVIATIE
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166481](https://mediere.anofm.ro/app/module/mediere/job/3166481)
-- **Location:** BACAU
-- **Status:** scraped
-
-### MECANIC AVIATIE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166478](https://mediere.anofm.ro/app/module/mediere/job/3166478)
 - **Location:** BACAU
 - **Status:** scraped
 
