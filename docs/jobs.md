@@ -10,11 +10,11 @@
 | Location | JUD. BACĂU, MUN. BACĂU, STR. CONDORILOR, NR.9 |
 | Website | [https://www.aerostar.com](https://www.aerostar.com) |
 | Careers | [https://cariere.aerostar.ro/jobs](https://cariere.aerostar.ro/jobs) |
-| Last Scraped | 2026-12-28 |
+| Last Scraped | 2026-12-29 |
 
-## Current Job Listings (32)
+## Current Job Listings (31)
 
-_Generated: 2026-12-28T15:46:47.493Z_
+_Generated: 2026-12-29T14:40:32.701Z_
 
 ### MECANIC AVIAȚIE
 
@@ -159,12 +159,6 @@ _Generated: 2026-12-28T15:46:47.493Z_
 ### GALVANIZATOR
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166694](https://mediere.anofm.ro/app/module/mediere/job/3166694)
-- **Location:** BACAU
-- **Status:** scraped
-
-### LACATUS MECANIC
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166687](https://mediere.anofm.ro/app/module/mediere/job/3166687)
 - **Location:** BACAU
 - **Status:** scraped
 
