@@ -10,11 +10,11 @@
 | Location | JUD. BACĂU, MUN. BACĂU, STR. CONDORILOR, NR.9 |
 | Website | [https://www.aerostar.com](https://www.aerostar.com) |
 | Careers | [https://cariere.aerostar.ro/jobs](https://cariere.aerostar.ro/jobs) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-01 |
 
-## Current Job Listings (32)
+## Current Job Listings (20)
 
-_Generated: 2026-12-31T13:59:49.544Z_
+_Generated: 2027-01-01T14:39:51.380Z_
 
 ### MECANIC AVIAȚIE
 
@@ -154,76 +154,4 @@ _Generated: 2026-12-31T13:59:49.544Z_
 - **URL:** [https://cariere.aerostar.ro/jobs/371fadbf-fb2b-41f5-8f68-7c5695c7723f](https://cariere.aerostar.ro/jobs/371fadbf-fb2b-41f5-8f68-7c5695c7723f)
 - **Work Mode:** on-site
 - **Location:** Bacau
-- **Status:** scraped
-
-### GALVANIZATOR
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166694](https://mediere.anofm.ro/app/module/mediere/job/3166694)
-- **Location:** BACAU
-- **Status:** scraped
-
-### LACATUS MECANIC
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166687](https://mediere.anofm.ro/app/module/mediere/job/3166687)
-- **Location:** BACAU
-- **Status:** scraped
-
-### STRUNGAR UNIVERSAL
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166681](https://mediere.anofm.ro/app/module/mediere/job/3166681)
-- **Location:** BACAU
-- **Status:** scraped
-
-### VOPSITOR INDUSTRIAL
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166674](https://mediere.anofm.ro/app/module/mediere/job/3166674)
-- **Location:** BACAU
-- **Status:** scraped
-
-### OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166661](https://mediere.anofm.ro/app/module/mediere/job/3166661)
-- **Location:** BACAU
-- **Status:** scraped
-
-### INGINER PRELUCRARI METALURGICE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166510](https://mediere.anofm.ro/app/module/mediere/job/3166510)
-- **Location:** BACAU
-- **Status:** scraped
-
-### inginer sudor
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166495](https://mediere.anofm.ro/app/module/mediere/job/3166495)
-- **Location:** BACAU
-- **Status:** scraped
-
-### INGINER MECANIC
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166487](https://mediere.anofm.ro/app/module/mediere/job/3166487)
-- **Location:** BACAU
-- **Status:** scraped
-
-### INGINER AVIATIE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166481](https://mediere.anofm.ro/app/module/mediere/job/3166481)
-- **Location:** BACAU
-- **Status:** scraped
-
-### MECANIC AVIATIE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166478](https://mediere.anofm.ro/app/module/mediere/job/3166478)
-- **Location:** BACAU
-- **Status:** scraped
-
-### ELECTROMECANIC
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166470](https://mediere.anofm.ro/app/module/mediere/job/3166470)
-- **Location:** BACAU
-- **Status:** scraped
-
-### TINICHIGIU STRUCTURIST DE AVIATIE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3166428](https://mediere.anofm.ro/app/module/mediere/job/3166428)
-- **Location:** BACAU
 - **Status:** scraped
